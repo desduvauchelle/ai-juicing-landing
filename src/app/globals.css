@@ -607,3 +607,10 @@ p.text-base-content\/50,
 /* Accessibility (WCAG 2.4.1): skip link, first Tab stop, visible only while focused. */
 .skip-link { position: absolute; left: 12px; top: 12px; z-index: 100; padding: 12px 18px; border-radius: 8px; background: var(--color-base-content); color: var(--color-base-100); font-weight: 600; transform: translateY(-200%); }
 .skip-link:focus-visible { transform: translateY(0); outline: 3px solid var(--robot-pink); outline-offset: 3px; }
+
+/* Accessibility (WCAG 1.4.3): the brand yellow is 1.16:1 as text on the light surfaces. In the light theme, text that
+   uses text-primary (resting, hover or group-hover, including SDK-rendered text) takes the brand pink instead
+   (#bd1679, 5.46:1 on base-100, 5.01:1 on base-200). The dark theme keeps yellow (14.4:1). Text colour only. */
+[data-theme='light'] .text-primary,
+[data-theme='light'] .hover\:text-primary:hover,
+[data-theme='light'] .group:hover .group-hover\:text-primary { color: var(--robot-pink); }
