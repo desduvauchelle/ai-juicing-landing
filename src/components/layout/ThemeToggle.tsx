@@ -66,7 +66,7 @@ export function ThemeToggle({ dict }: { dict: Dictionary }) {
 
 	return (
 		<div className="flex items-center gap-2">
-			<span className="text-sm text-base-content/50">{dict['theme.label']}</span>
+			<span className="text-sm text-base-content/65">{dict['theme.label']}</span>
 			<div className="join" role="group" aria-label={dict['theme.label']}>
 				{OPTIONS.map((option) => {
 					const selected = preference === option.value

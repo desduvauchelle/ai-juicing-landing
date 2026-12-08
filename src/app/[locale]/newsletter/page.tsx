@@ -37,7 +37,7 @@ export default async function NewsletterPage({
 	return (
 		<main className="container mx-auto px-4 py-12">
 			<h1 className="text-4xl font-bold text-center mb-2">{dict['newsletter.heading']}</h1>
-			<p className="text-center text-base-content/60 mb-10">{dict['newsletter.subtitle']}</p>
+			<p className="text-center text-base-content/65 mb-10">{dict['newsletter.subtitle']}</p>
 			<p className="max-w-2xl mx-auto mb-10 text-center text-base-content/70">
 				Get a short note when there is something worth sharing: a new experiment, a
 					useful lesson from the channel, or an update to one of the projects on the
@@ -55,7 +55,7 @@ export default async function NewsletterPage({
 			</div>
 
 			{issues.length === 0 ? (
-				<p className="text-center py-16 text-base-content/50">{dict['newsletter.empty']}</p>
+				<p className="text-center py-16 text-base-content/65">{dict['newsletter.empty']}</p>
 			) : (
 				<ul className="max-w-2xl mx-auto divide-y divide-base-300">
 					{issues.map((issue) => (
@@ -65,7 +65,7 @@ export default async function NewsletterPage({
 								className="group block"
 							>
 								{issue.sentAt && (
-									<time className="text-sm text-base-content/50">
+									<time className="text-sm text-base-content/65">
 										{formatDate(issue.sentAt, locale)}
 									</time>
 								)}

@@ -70,7 +70,7 @@ export default async function BlogTopicPage({
 			<h1 className="text-4xl font-bold text-center mb-2">
 				{fill(dict['blog.topic.title'], { topic: page.topic.label })}
 			</h1>
-			<p className="text-center text-base-content/60 mb-10">
+			<p className="text-center text-base-content/65 mb-10">
 				{fill(dict['blog.topic.subtitle'], {
 					topic: page.topic.label,
 					count: String(page.topic.postCount),

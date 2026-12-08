@@ -591,3 +591,15 @@ a:focus-visible,button:focus-visible { outline-color: var(--robot-pink); }
 .legal-resources li { margin-block: 12px; font-size: 14px; line-height: 1.6; }
 .legal-links { border-top: 1px solid var(--hub-line); padding-top: 25px; display: flex; flex-wrap: wrap; gap: 20px; font-size: 13px; }
 @media (max-width: 767px) { .legal-document { padding-top: 40px; } .legal-intro { font-size: 16px; } }
+
+/* Accessibility (WCAG 1.4.3): muted text rendered by @growth-engine/sdk-client uses base-content at 50% / 60%
+   (3.0 to 4.2:1 on the light surfaces). Raise it to 65% (4.7:1 or better on every light and dark surface). Colour only. */
+time.text-xs.text-base-content\/50,
+time.text-sm.text-base-content\/50,
+div.text-xs.text-base-content\/60,
+div.text-center.py-16.text-base-content\/50,
+p.mt-1.text-base-content\/60,
+p.mt-2.text-base-content\/60,
+p.text-base-content\/50,
+.card-body > p.text-base-content\/60,
+.form-control label.label { color: color-mix(in oklab, var(--color-base-content) 65%, transparent); }

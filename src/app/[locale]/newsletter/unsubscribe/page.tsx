@@ -40,7 +40,7 @@ export default async function NewsletterUnsubscribePage({
 					successHint={dict['newsletter.unsubscribe.successHint']}
 				/>
 
-				<p className="mt-6 text-center text-sm text-base-content/60">
+				<p className="mt-6 text-center text-sm text-base-content/65">
 					<Link href={localizedPath('/newsletter', locale)} className="link">
 						{dict['newsletter.back']}
 					</Link>

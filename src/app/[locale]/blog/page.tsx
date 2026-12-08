@@ -42,7 +42,7 @@ export default async function BlogPage({
 	return (
 		<main className="container mx-auto px-4 py-12">
 			<h1 className="text-4xl font-bold text-center mb-2">{dict['blog.heading']}</h1>
-			<p className="text-center text-base-content/60 mb-10">
+			<p className="text-center text-base-content/65 mb-10">
 				{dict['blog.subtitle']}
 			</p>
 			<section className="max-w-2xl mx-auto mb-10 text-base-content/70" aria-labelledby="notes-intro">

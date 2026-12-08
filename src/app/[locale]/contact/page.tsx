@@ -46,7 +46,7 @@ export default async function ContactPage({
 
 			{/* FormRenderer supplies the page's one semantic H1 using the configured form name. */}
 			<p className="text-4xl font-bold text-center mb-2">{dict['contact.heading']}</p>
-			<p className="text-center text-base-content/60 mb-10">
+			<p className="text-center text-base-content/65 mb-10">
 				{dict['contact.subtitle']}
 			</p>
 

@@ -88,7 +88,7 @@ export default async function AuthorDetailPage({
 				</h2>
 
 				{posts.length === 0 ? (
-					<div className="text-center py-16 text-base-content/50">
+					<div className="text-center py-16 text-base-content/65">
 						<p className="text-lg">{dict['authors.posts.empty']}</p>
 					</div>
 				) : (
