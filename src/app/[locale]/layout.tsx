@@ -40,8 +40,9 @@ export default async function LocaleLayout({
 			<SiteJsonLd />
 			{/* Site-wide Organization / LocalBusiness structured data */}
 			{business && <BusinessJsonLd config={business} />}
+			<a href="#main-content" className="skip-link">{dict['a11y.skip.to.content']}</a>
 			<Header dict={dict} locale={locale} />
-			<main className="flex-1">{children}</main>
+			<main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">{children}</main>
 			<NeonHeadingEffects />
 			<Footer dict={dict} locale={locale} />
 		</>

@@ -3,6 +3,7 @@ import type { Dictionary } from './en'
 const fr: Dictionary = {
 	// Navigation
 	'nav.home': 'Accueil',
+	'a11y.skip.to.content': 'Aller au contenu principal',
 	'nav.blog': 'Notes',
 	'nav.contact': 'Contact',
 

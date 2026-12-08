@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { LanguageSwitcher } from './LanguageSwitcher'
 
@@ -17,10 +17,27 @@ export function MobileMenu({
 	locale: string
 }) {
 	const [menuOpen, setMenuOpen] = useState(false)
+	const toggleRef = useRef<HTMLButtonElement>(null)
+
+	// Escape closes the menu; if focus was inside it, send focus back to the toggle.
+	useEffect(() => {
+		if (!menuOpen) return
+		function onKeyDown(event: KeyboardEvent) {
+			if (event.key !== 'Escape') return
+			const nav = document.getElementById('mobile-navigation')
+			const focusWasInMenu = !!nav && nav.contains(document.activeElement)
+			setMenuOpen(false)
+			if (focusWasInMenu || document.activeElement === toggleRef.current) toggleRef.current?.focus()
+		}
+		document.addEventListener('keydown', onKeyDown)
+		return () => document.removeEventListener('keydown', onKeyDown)
+	}, [menuOpen])
 
 	return (
 		<>
 			<button
+				ref={toggleRef}
+				type="button"
 				className="md:hidden btn btn-ghost btn-square"
 				onClick={() => setMenuOpen(!menuOpen)}
 				aria-label="Toggle menu"

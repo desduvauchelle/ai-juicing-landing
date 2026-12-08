@@ -1,6 +1,7 @@
 const en = {
 	// Navigation
 	'nav.home': 'Home',
+	'a11y.skip.to.content': 'Skip to main content',
 	'nav.blog': 'Notes',
 	'nav.contact': 'Contact',
 
