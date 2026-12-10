@@ -74,6 +74,13 @@ const fr: Dictionary = {
 	'footer.copyright': '\u00A9 {year} AI Juicing. Tous droits r\u00E9serv\u00E9s.',
 	'footer.powered.by': 'Propuls\u00E9 par',
 
+	// Not found
+	'notfound.heading': "Page introuvable",
+	'notfound.body': "Cette page s'est \u00E9gar\u00E9e. Le lien est peut-\u00EAtre ancien, ou l'adresse mal saisie. Voici quelques bons endroits pour reprendre.",
+	'notfound.cta.home': "Retour \u00E0 l'accueil",
+	'notfound.cta.projects': "Voir les projets",
+	'notfound.cta.blog': "Lire les notes",
+
 	// Theme
 	'theme.label': 'Th\u00E8me',
 	'theme.light': 'Clair',

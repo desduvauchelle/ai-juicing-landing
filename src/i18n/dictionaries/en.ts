@@ -71,6 +71,13 @@ const en = {
 	'footer.copyright': '\u00A9 {year} AI Juicing. All rights reserved.',
 	'footer.powered.by': 'Powered by',
 
+	// Not found
+	'notfound.heading': "Page not found",
+	'notfound.body': "That page has wandered off. The link may be old, or the address mistyped. Here are a few good places to pick things up again.",
+	'notfound.cta.home': "Back to home",
+	'notfound.cta.projects': "Browse the projects",
+	'notfound.cta.blog': "Read the notes",
+
 	// Theme
 	'theme.label': 'Theme',
 	'theme.light': 'Light',

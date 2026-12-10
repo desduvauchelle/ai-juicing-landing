@@ -20,7 +20,7 @@ export function Footer({ dict, locale }: { dict: Dictionary; locale: string }) {
 					</div>
 
 					<div>
-						<h4 className="font-semibold mb-2">{dict['footer.navigation']}</h4>
+						<h3 className="font-semibold mb-2">{dict['footer.navigation']}</h3>
 						<nav className="flex flex-col gap-1">
 							<Link href={localizedPath('/', locale)} className="text-sm text-base-content/65 hover:text-primary">{dict['nav.home']}</Link>
 							<Link href={localizedPath('/channel', locale)} className="text-sm text-base-content/65 hover:text-primary">The channel</Link>
@@ -32,7 +32,7 @@ export function Footer({ dict, locale }: { dict: Dictionary; locale: string }) {
 					</div>
 
 					<div>
-						<h4 className="font-semibold mb-2">{dict['footer.legal']}</h4>
+						<h3 className="font-semibold mb-2">{dict['footer.legal']}</h3>
 						<nav className="flex flex-col gap-1">
 							<Link href={localizedPath('/legal', locale)} className="text-sm text-base-content/65 hover:text-primary">{dict['footer.legal.notice']}</Link>
 							<Link href={localizedPath('/privacy', locale)} className="text-sm text-base-content/65 hover:text-primary">{dict['footer.privacy.policy']}</Link>
